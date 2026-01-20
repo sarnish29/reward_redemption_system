@@ -1,0 +1,248 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #042c83c6;
+}
+
+/* Login form container */
+.login-form {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 40px 45px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Logo and institute name */
+.logo-container {
+  text-align: center;
+  margin: 0 auto 25px auto;
+  max-width: 320px;
+}
+
+.logo-text {
+  color: #1e293b;
+  margin: 0;
+}
+
+.institute-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+  color: #94a3b8;
+  line-height: 1.4;
+}
+
+.portal-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: #60a5fa;
+  margin-top: 10px;
+  letter-spacing: 0.5px;
+  line-height: 1.3;
+}
+
+/* Welcome text */
+.welcome-text {
+  color: #f8fafc;
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  margin: 20px 0 30px 0;
+  letter-spacing: 0.5px;
+}
+
+/* Input fields */
+.login-fields {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  color: #e2e8f0;
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px 15px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #f8fafc;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  margin-top: 6px;
+}
+
+.login-input:focus {
+  outline: none;
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 1px #60a5fa;
+  background-color: #1e293b;
+}
+
+.login-input::placeholder {
+  color: #64748b;
+}
+
+/* Login button */
+.login-button {
+  width: 100%;
+  padding: 12px 20px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 25px;
+  padding: 12px;
+  display: block;
+  text-align: center;
+}
+
+.login-button:hover {
+  background-color: #2563eb;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 25px 0;
+  color: #64748b;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #334155;
+}
+
+.divider span {
+  padding: 0 15px;
+}
+
+/* Google button container */
+.google-button-container {
+  width: 100%;
+  max-width: 300px;
+  margin: 20px auto 0 auto;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+/* Style the Google button */
+button[aria-label^='Sign in with Google'] {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 5px !important;
+  height: 44px !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  background-color: #2d3748 !important;
+  border: 1px solid #4a5568 !important;
+  color: #fff !important;
+  transition: all 0.2s !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+button[aria-label^='Sign in with Google']:hover {
+  background-color: #374151 !important;
+}
+
+button[aria-label^='Sign in with Google'] div {
+  background: none !important;
+  box-shadow: none !important;
+}
+
+/* Error message */
+.error-message {
+  color: #fca5a5;
+  background-color: rgba(220, 38, 38, 0.1);
+  font-size: 13px;
+  margin: 0 0 15px 0;
+  text-align: center;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border-left: 3px solid #fca5a5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .login-form {
+    padding: 35px 25px;
+    max-width: 100%;
+  }
+  
+  .welcome-text {
+    font-size: 22px;
+    margin: 15px 0 20px;
+  }
+  
+  .portal-name {
+    font-size: 22px;
+  }
+  
+  .institute-name {
+    font-size: 16px;
+  }
+  
+  .login-container {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-form {
+    padding: 30px 20px;
+  }
+  
+  .welcome-text {
+    font-size: 20px;
+    margin: 10px 0 15px;
+  }
+  
+  .portal-name {
+    font-size: 20px;
+  }
+  
+  .institute-name {
+    font-size: 15px;
+  }
+}

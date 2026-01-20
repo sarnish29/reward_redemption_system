@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #eef6fb;
+}
+
+.sidebar {
+  position: fixed;
+  top: 90px;
+  left: 0;
+  width: 250px;
+  height: calc(100vh - 90px);
+  background-color: #364156;
+  padding-top: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 14px 24px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.sidebar li:hover {
+  background-color: #44536a;
+}
+
+.table-container5 {
+  position: fixed;
+  top: 90px;                  
+  left: 250px;               
+  right: 0;
+  bottom: 0;
+  padding: 24px 32px;
+  background-color: #eef6fb;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.table-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  height: 100%;
+  background-color: #26b2d980;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.custom-table thead {
+  background-color: #2f3b52;
+  color: white;
+}
+
+.custom-table thead th {
+  padding: 16px 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  border: none;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  vertical-align: middle;
+}
+
+.custom-table th:first-child,
+.custom-table td:first-child {
+  width: 30%;
+}
+
+.custom-table th:nth-child(2),
+.custom-table td:nth-child(2) {
+  width: 20%;
+}
+
+.custom-table th:nth-child(3),
+.custom-table td:nth-child(3) {
+  width: 20%;
+}
+
+.custom-table th:last-child,
+.custom-table td:last-child {
+  width: 30%;
+}
+
+.custom-table tbody {
+  display: block;
+  height: calc(100% - 56px);
+  overflow-y: auto;
+  background: white;
+}
+
+.custom-table thead,
+.custom-table tbody tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.custom-table tbody tr {
+  height: 52px;
+  border-bottom: 1px solid #e5e7eb;
+  transition: background-color 0.2s ease;
+}
+
+.custom-table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.custom-table tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+.custom-table td {
+  padding: 12px 8px;
+  text-align: center;
+  font-size: 14px;
+  color: #4a5568;
+  vertical-align: middle;
+}
+
+.custom-table td > * {
+  margin: 0 auto;
+}
+
+.view-btn {
+  padding: 6px 14px;
+  font-size: 13px;
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.view-btn:hover {
+  background-color: #4338ca;
+}

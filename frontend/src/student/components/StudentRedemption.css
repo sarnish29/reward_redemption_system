@@ -1,0 +1,105 @@
+:root {
+  --sidebar-width: 250px;
+  --navbar-height: 80px;
+  --primary-bg: #e8f4ff;
+  --accent-color: #2563eb;
+  --text-primary: #1e293b;
+  --radius: 0.75rem;
+}
+
+.redemption-page {
+  margin-left: var(--sidebar-width);
+  min-height: 100vh;
+  padding-top: var(--navbar-height);
+  padding-bottom: var(--navbar-height);
+  background: linear-gradient(to bottom, #e8f4ff, var(--primary-bg));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.redemption-wrapper {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+
+.points-header-text {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.points-value {
+  margin-left: 0.5rem;
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+.marks-card {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 2px solid rgba(0, 0, 0, 0.35);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.30),
+    0 8px 16px rgba(0, 0, 0, 0.22);
+}
+
+.table-row {
+  display: grid;
+}
+
+.table-header {
+  background: #1f2937;
+}
+
+.header-cell {
+  padding: 1.25rem;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  border-right: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.header-cell:last-child {
+  border-right: none;
+}
+
+.table-body {
+  background-color: #e5e7eb; 
+}
+
+.body-cell {
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  border-right: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.body-cell:last-child {
+  border-right: none;
+}
+
+.total-marks-text {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.total-marks-text span {
+  font-weight: 700;
+  margin-left: 0.5rem;
+  color: var(--accent-color);
+}

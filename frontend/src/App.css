@@ -1,0 +1,49 @@
+/* ===============================
+   THEME VARIABLES
+================================ */
+
+/* LIGHT THEME (DEFAULT) */
+body[data-theme="light"],
+body {
+  --bg-main: #f4f6f9;
+  --bg-card: #ffffff;
+  --bg-navbar: #2d3748;
+  --bg-sidebar: #2d3748;
+
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
+
+  --border-color: #e5e7eb;
+}
+
+/* DARK THEME */
+body[data-theme="dark"] {
+  --bg-main: #0f172a;
+  --bg-card: #1e293b;
+  --bg-navbar: #020617;
+  --bg-sidebar: #020617;
+
+  --text-primary: #f9fafb;
+  --text-secondary: #cbd5f5;
+  --text-muted: #94a3b8;
+
+  --border-color: #334155;
+}
+
+/* ===============================
+   GLOBAL BASE
+================================ */
+
+body {
+  margin: 0;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* Prevent overlap issues */
+* {
+  box-sizing: border-box;
+}

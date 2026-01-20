@@ -1,0 +1,82 @@
+.navbar2 {
+  width: 100%;
+  height: 14vh;                     
+  background-color: rgba(45, 55, 72, 0.95);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 2.5rem;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 90px;                     
+  width: auto;                       
+  max-width: 750px;                  
+  object-fit: contain;               
+}
+
+.navbar-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  background-color: rgba(45, 55, 72, 0.9);
+  padding: 0.7rem 1.6rem;
+  border-radius: 10px;
+}
+
+.theme-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.4rem;
+  border-radius: 50%;
+}
+
+.theme-toggle:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.icon {
+  font-size: 1.4rem;
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.icon:hover {
+  color: #4fd1c5;
+}
+
+.user-icon {
+  font-size: 1.8rem;
+}
+
+.logout-button {
+  background-color: #4fd1c5;
+  color: #1a202c;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.4rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background-color: #38b2ac;
+}
